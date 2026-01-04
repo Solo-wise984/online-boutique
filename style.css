@@ -1,0 +1,57 @@
+/* Product Grid Layout */
+.product-grid {
+    display: grid;
+    /* This makes it responsive: 4 columns on desktop, 1 on mobile */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Individual Product Cards */
+.product-card {
+    background: #fff;
+    border: 1px solid #eee;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    transition: all 0.4s ease; /* Transition for visual engagement */
+}
+
+/* Requirement 2.ii: Hover Effect */
+.product-card:hover {
+    transform: translateY(-10px); /* Lifts the card up */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    border-color: var(--accent-color);
+}
+
+.product-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover; /* Keeps boutique photos looking sharp */
+    border-radius: 5px;
+}
+
+.price {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #d4a373;
+    margin: 10px 0;
+}
+
+/* Button Styling */
+.add-to-cart {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: background 0.3s;
+}
+
+.add-to-cart:hover {
+    background-color: var(--accent-color);
+}
